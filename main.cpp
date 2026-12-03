@@ -1,12 +1,6 @@
 #include <string>
 #include <vector>
 
-void min_of_two() {
-    int a = 33, b = 57;
-    int m = (a < b) ? a : b;
-    (void)m;
-}
-
 void is_even() {
     int n = 256;
     bool even = (n % 2 == 0);
@@ -29,17 +23,18 @@ void count_spaces() {
 }
 
 extern "C" int hidden_harbor();
-extern "C" void amber_crescent();
-extern "C" void subtle_maple();
-extern "C" void brisk_canyon();
+extern "C" void clever_ripple();
+extern "C" void radiant_cove();
+extern "C" void cobalt_thorn();
+extern "C" void sable_lantern();
 
 int main() {
-    min_of_two();
     is_even();
     triangular_number();
     count_spaces();
-    amber_crescent();
-    subtle_maple();
-    brisk_canyon();
+    clever_ripple();
+    radiant_cove();
+    cobalt_thorn();
+    sable_lantern();
     return hidden_harbor();
 }
